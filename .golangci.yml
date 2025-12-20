@@ -1,3 +1,4 @@
+# https://golangci-lint.run/docs/configuration/file/
 version: "2"
 linters:
   default: all
@@ -33,7 +34,6 @@ linters:
       - third_party$
       - builtin$
       - examples$
-linters-settings:
 
 formatters:
   enable:
